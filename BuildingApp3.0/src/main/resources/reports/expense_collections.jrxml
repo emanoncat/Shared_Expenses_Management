@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport name="expense_collections" language="java" pageWidth="842" pageHeight="595" orientation="Landscape" columnWidth="786" leftMargin="28" rightMargin="28" topMargin="22" bottomMargin="18" uuid="aa4f1003-f00d-4eda-820d-000000000001">
+    <parameter name="Heading" class="java.lang.String"/>
+    <parameter name="ReportDate" class="java.lang.String"/>
+    <parameter name="Note" class="java.lang.String"/>
+    <parameter name="Total" class="java.math.BigDecimal"/>
+    <parameter name="Paid" class="java.math.BigDecimal"/>
+    <parameter name="Balance" class="java.math.BigDecimal"/>
+    <parameter name="Charts" class="java.awt.Image"/>
+    <field name="expense" class="java.lang.String"/>
+    <field name="date" class="java.lang.String"/>
+    <field name="total" class="java.math.BigDecimal"/>
+    <field name="assigned" class="java.math.BigDecimal"/>
+    <field name="collected" class="java.math.BigDecimal"/>
+    <field name="remaining" class="java.math.BigDecimal"/>
+    <title height="300">
+        <element kind="staticText" uuid="aa4f1003-f00d-4eda-820d-000000000002" x="0" y="0" width="786" height="62" mode="Opaque" backcolor="#17332D"><text><![CDATA[ ]]></text></element>
+        <element kind="staticText" uuid="aa4f1003-f00d-4eda-820d-000000000003" x="16" y="4" width="330" height="19" fontName="DejaVu Sans" fontSize="10.0" forecolor="#EFC777" vTextAlign="Middle" bold="true">
+            <text><![CDATA[BUILDING MANAGEMENT]]></text>
+        </element>
+        <element kind="textField" uuid="aa4f1003-f00d-4eda-820d-000000000004" x="16" y="20" width="620" height="36" fontName="DejaVu Sans" fontSize="20.0" forecolor="#FFFFFF" vTextAlign="Middle" bold="true">
+            <expression><![CDATA[$P{Heading}]]></expression>
+        </element>
+        <element kind="textField" uuid="aa4f1003-f00d-4eda-820d-000000000005" x="644" y="24" width="126" height="26" fontName="DejaVu Sans" fontSize="11.0" forecolor="#FFFFFF" vTextAlign="Middle" hTextAlign="Right">
+            <expression><![CDATA[$P{ReportDate}]]></expression>
+        </element>
+        <element kind="staticText" uuid="aa4f1003-f00d-4eda-820d-000000000006" x="12" y="66" width="244" height="20" fontName="DejaVu Sans" fontSize="10.0" forecolor="#586B63" vTextAlign="Middle">
+            <text><![CDATA[Expenses]]></text>
+        </element>
+        <element kind="textField" uuid="aa4f1003-f00d-4eda-820d-000000000007" x="12" y="84" width="244" height="30" fontName="DejaVu Sans" fontSize="17.0" forecolor="#18211E" vTextAlign="Middle" bold="true" pattern="#,##0.00">
+            <expression><![CDATA[$P{Total}]]></expression>
+        </element>
+        <element kind="staticText" uuid="aa4f1003-f00d-4eda-820d-000000000008" x="274" y="66" width="244" height="20" fontName="DejaVu Sans" fontSize="10.0" forecolor="#586B63" vTextAlign="Middle">
+            <text><![CDATA[Collected]]></text>
+        </element>
+        <element kind="textField" uuid="aa4f1003-f00d-4eda-820d-000000000009" x="274" y="84" width="244" height="30" fontName="DejaVu Sans" fontSize="17.0" forecolor="#18211E" vTextAlign="Middle" bold="true" pattern="#,##0.00">
+            <expression><![CDATA[$P{Paid}]]></expression>
+        </element>
+        <element kind="staticText" uuid="aa4f1003-f00d-4eda-820d-000000000010" x="536" y="66" width="244" height="20" fontName="DejaVu Sans" fontSize="10.0" forecolor="#586B63" vTextAlign="Middle">
+            <text><![CDATA[Remaining]]></text>
+        </element>
+        <element kind="textField" uuid="aa4f1003-f00d-4eda-820d-000000000011" x="536" y="84" width="244" height="30" fontName="DejaVu Sans" fontSize="17.0" forecolor="#B23A2E" vTextAlign="Middle" bold="true" pattern="#,##0.00">
+            <expression><![CDATA[$P{Balance}]]></expression>
+        </element>
+        <element kind="staticText" uuid="aa4f1003-f00d-4eda-820d-000000000012" x="0" y="118" width="786" height="1" mode="Opaque" backcolor="#DDE3DE"><text><![CDATA[ ]]></text></element>
+        <element kind="image" uuid="aa4f1003-f00d-4eda-820d-000000000013" x="0" y="124" width="786" height="168" scaleImage="RetainShape">
+            <expression><![CDATA[$P{Charts}]]></expression>
+        </element>
+    </title>
+    <columnHeader height="27">
+        <element kind="staticText" uuid="aa4f1003-f00d-4eda-820d-000000000014" x="0" y="0" width="786" height="26" mode="Opaque" backcolor="#DDF0E8"><text><![CDATA[ ]]></text></element>
+        <element kind="staticText" uuid="aa4f1003-f00d-4eda-820d-000000000015" x="6" y="0" width="208" height="26" fontName="DejaVu Sans" fontSize="10.0" forecolor="#17332D" vTextAlign="Middle" bold="true">
+            <text><![CDATA[Expense]]></text>
+        </element>
+        <element kind="staticText" uuid="aa4f1003-f00d-4eda-820d-000000000016" x="226" y="0" width="82" height="26" fontName="DejaVu Sans" fontSize="10.0" forecolor="#17332D" vTextAlign="Middle" bold="true">
+            <text><![CDATA[Date]]></text>
+        </element>
+        <element kind="staticText" uuid="aa4f1003-f00d-4eda-820d-000000000017" x="320" y="0" width="106" height="26" fontName="DejaVu Sans" fontSize="10.0" forecolor="#17332D" vTextAlign="Middle" bold="true" hTextAlign="Right">
+            <text><![CDATA[Total]]></text>
+        </element>
+        <element kind="staticText" uuid="aa4f1003-f00d-4eda-820d-000000000018" x="438" y="0" width="106" height="26" fontName="DejaVu Sans" fontSize="10.0" forecolor="#17332D" vTextAlign="Middle" bold="true" hTextAlign="Right">
+            <text><![CDATA[Assigned]]></text>
+        </element>
+        <element kind="staticText" uuid="aa4f1003-f00d-4eda-820d-000000000019" x="556" y="0" width="106" height="26" fontName="DejaVu Sans" fontSize="10.0" forecolor="#17332D" vTextAlign="Middle" bold="true" hTextAlign="Right">
+            <text><![CDATA[Collected]]></text>
+        </element>
+        <element kind="staticText" uuid="aa4f1003-f00d-4eda-820d-000000000020" x="674" y="0" width="106" height="26" fontName="DejaVu Sans" fontSize="10.0" forecolor="#17332D" vTextAlign="Middle" bold="true" hTextAlign="Right">
+            <text><![CDATA[Remaining]]></text>
+        </element>
+    </columnHeader>
+    <detail>
+        <band height="25" splitType="Prevent">
+            <element kind="textField" uuid="aa4f1003-f00d-4eda-820d-000000000021" x="6" y="1" width="208" height="22" fontName="DejaVu Sans" fontSize="10.0" forecolor="#18211E" vTextAlign="Middle" textAdjust="StretchHeight">
+            <expression><![CDATA[$F{expense}]]></expression>
+        </element>
+            <element kind="textField" uuid="aa4f1003-f00d-4eda-820d-000000000022" x="226" y="1" width="82" height="22" fontName="DejaVu Sans" fontSize="10.0" forecolor="#18211E" vTextAlign="Middle" textAdjust="StretchHeight">
+            <expression><![CDATA[$F{date}]]></expression>
+        </element>
+            <element kind="textField" uuid="aa4f1003-f00d-4eda-820d-000000000023" x="320" y="1" width="106" height="22" fontName="DejaVu Sans" fontSize="10.0" forecolor="#18211E" vTextAlign="Middle" hTextAlign="Right" pattern="#,##0.00">
+            <expression><![CDATA[$F{total}]]></expression>
+        </element>
+            <element kind="textField" uuid="aa4f1003-f00d-4eda-820d-000000000024" x="438" y="1" width="106" height="22" fontName="DejaVu Sans" fontSize="10.0" forecolor="#18211E" vTextAlign="Middle" hTextAlign="Right" pattern="#,##0.00">
+            <expression><![CDATA[$F{assigned}]]></expression>
+        </element>
+            <element kind="textField" uuid="aa4f1003-f00d-4eda-820d-000000000025" x="556" y="1" width="106" height="22" fontName="DejaVu Sans" fontSize="10.0" forecolor="#18211E" vTextAlign="Middle" hTextAlign="Right" pattern="#,##0.00">
+            <expression><![CDATA[$F{collected}]]></expression>
+        </element>
+            <element kind="textField" uuid="aa4f1003-f00d-4eda-820d-000000000026" x="674" y="1" width="106" height="22" fontName="DejaVu Sans" fontSize="10.0" forecolor="#18211E" vTextAlign="Middle" hTextAlign="Right" pattern="#,##0.00">
+            <expression><![CDATA[$F{remaining}]]></expression>
+        </element>
+            <element kind="line" uuid="aa4f1003-f00d-4eda-820d-000000000027" x="0" y="24" width="786" height="1" forecolor="#DDE3DE" positionType="FixRelativeToBottom"/>
+        </band>
+    </detail>
+    <pageFooter height="34">
+        <element kind="staticText" uuid="aa4f1003-f00d-4eda-820d-000000000028" x="0" y="4" width="786" height="1" mode="Opaque" backcolor="#DDE3DE"><text><![CDATA[ ]]></text></element>
+        <element kind="textField" uuid="aa4f1003-f00d-4eda-820d-000000000029" x="0" y="7" width="670" height="25" fontName="DejaVu Sans" fontSize="9.0" forecolor="#586B63" vTextAlign="Middle">
+            <expression><![CDATA[$P{Note}]]></expression>
+        </element>
+        <element kind="textField" uuid="aa4f1003-f00d-4eda-820d-000000000030" x="675" y="7" width="111" height="25" fontName="DejaVu Sans" fontSize="9.0" forecolor="#586B63" vTextAlign="Middle" hTextAlign="Right">
+            <expression><![CDATA["Page " + $V{PAGE_NUMBER}]]></expression>
+        </element>
+    </pageFooter>
+</jasperReport>
+
